@@ -1,0 +1,18 @@
+include @/common/button/_button
+
+mixin filter(data = {})
+  -
+    const {
+      controls = []
+    } = data
+  if controls.length
+    ul.filter
+      each btn in controls
+        li.filter__item
+          +button({
+            tag: '',
+            text: btn.text,
+            mod: `${btn.mod || ''}`,
+            extraClass: btn.extraClass,
+            attrs: { target: btn.target || '_self' }
+          })

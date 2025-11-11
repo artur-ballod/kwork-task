@@ -1,0 +1,12 @@
+.link {
+	@include font-setting(var(--primary-font), toRem(14), 110%, 500, var(--black-color));
+	text-decoration: underline;
+	text-decoration-skip-ink: none;
+	transition: 0.2s ease-in;
+
+	&:hover {
+		color: var(--accent-color);
+		text-decoration-color: var(--accent-color);
+		transition: 0.2s ease-out;
+	}
+}

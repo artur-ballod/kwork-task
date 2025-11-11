@@ -1,0 +1,24 @@
+include @/data/_data
+include @/blocks/direction/_direction
+include @/blocks/variants/_variants
+include @/blocks/selection/_selection
+
+doctype html
+html(lang="ru")
+  head
+    meta(charset="UTF-8")
+    meta(name="robots" content="noindex")
+    meta(name="viewport" content="width=device-width,initial-scale=1")
+    title Тестовое задание Kwork-task
+  body.body
+    //- header
+    //- main
+    main.main
+      //- первый блок
+      +directionBlock(directionData)
+      //- второй блок
+      +variantsBlock(cardsData)
+      //- третий блок
+      +selectionBlock(imagesData, items)
+    //- footer
+    script(type="module" src="main.js")

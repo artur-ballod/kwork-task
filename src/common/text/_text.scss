@@ -1,0 +1,12 @@
+.description {
+	@include font-setting(var(--primary-font), toRem(24), 130%, 500, var(--black-color));
+	text-align: left;
+
+	@media only screen and (max-width: 1600px) {
+		font-size: toRem(22);
+	}
+
+	@media only screen and (max-width: 960px) {
+		font-size: toRem(18);
+	}
+}

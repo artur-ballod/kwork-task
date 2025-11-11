@@ -1,0 +1,23 @@
+include @/common/badge/_badge
+include @/common/title/_title
+include @/common/link/_link
+
+mixin card(data = {})
+  -
+    const {
+      title = '',
+      coloredWord = '',
+      extraClass = '',
+      badgeType = '',
+      badgePosition = '',
+      linkHref = '#',
+      linkClass = '',
+      linkAttrs = {},
+      contentTypeClass = '',
+      badgeClass = ''
+    } = data;
+  .card(class=contentTypeClass)
+    if badgeType
+      +badge(badgeType, badgePosition, badgeClass)
+    +title(title, coloredWord, '', 'b', extraClass)
+    +cardLink(linkHref, 'Подробнее', linkClass, linkAttrs)

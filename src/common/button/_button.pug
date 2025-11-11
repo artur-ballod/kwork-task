@@ -1,0 +1,24 @@
+mixin button(data = {})
+  -
+    const {
+      tag = 'button',
+      href = '#',
+      type = 'button',
+      text = 'Кнопка',
+      mod = '',
+      extraClass = '',
+      attrs = {},
+      id = '',
+      accept = '',
+    } = data
+
+    const classes = ['button']
+    if (mod) classes.push(`button--${mod}`)
+    if (extraClass) classes.push(extraClass)
+    const classString = classes.join(' ')
+
+  if tag === 'a'
+    a(class=classString href=href target="_self")= text
+        
+  else
+    button(type=type class=classString)= text

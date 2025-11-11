@@ -1,0 +1,9 @@
+include @/common/title/_title
+include @/components/card/_card
+
+mixin variantsBlock(cardsData)
+  section.variants.section
+    +title('Основные варианты обучения', '', '', 'h2', 'variants__title')
+    .variants__list
+      each card in cardsData
+        +card(card)

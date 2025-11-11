@@ -1,0 +1,8 @@
+mixin pictureBlock(src, alt='', className='')
+  -
+    const baseName = src.replace(/(\.webp|\.png)$/i, '');
+    const classes = className ? `picture ${className}` : 'picture';
+  picture(class=classes)
+    source(type="image/webp" srcset=`${baseName}.webp 1x, ${baseName}_2x.webp 2x`)
+    source(type="image/png" srcset=`${baseName}.png 1x, ${baseName}_2x.png 2x`)
+    img(class="picture__img" src=`${baseName}.png` alt=alt loading="lazy")

@@ -1,0 +1,5 @@
+mixin cardLink(href = '#', text = 'Подробнее', linkClass = '', attrs = {})
+	-
+		const baseClass = 'link';
+		const classes = [baseClass, linkClass].filter(Boolean).join(' ');
+	a(class=classes, href=href)&attributes(attrs)= text

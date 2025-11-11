@@ -1,0 +1,16 @@
+include @/common/title/_title
+include @/components/filter/_filter
+
+mixin directionBlock(data = {})
+  -
+    const {
+      titleText = '',
+      coloredWord = '',
+      colorClass = '',
+      tag = 'h2',
+      titleClass = '',
+      controls = []
+    } = data;
+  section.direction.section
+    +title(titleText, coloredWord, colorClass, tag, titleClass)
+    +filter({ controls })

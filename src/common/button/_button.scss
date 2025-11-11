@@ -1,0 +1,61 @@
+.button {
+    width: auto;
+    @include flex-setting(column, center, center);
+    padding: toRem(13.5) toRem(19);
+    @include font-setting(var(--secondary-font), toRem(16), 130%, 500, var(--black-color));
+    text-decoration: none;
+    border: toRem(1) solid var(--accent-color);
+    border-radius: toRem(30);
+    background-color: transparent;
+    transition: 0.2s ease-in;
+    cursor: pointer;
+
+    @media only screen and (max-width: 1600px) {
+        font-size: toRem(14);
+        padding: toRem(11) toRem(17);
+    }
+
+    @media only screen and (max-width: 960px) {
+        font-size: toRem(12);
+        padding: toRem(5) toRem(11);
+        white-space: nowrap;
+        text-overflow: ellipsis;
+    }
+
+    &:hover {
+        background-color: var(--hover-btn-bg-color);
+        color: var(--hover-btn-text-color);
+        transition: 0.2s ease-out;
+    }
+
+    &:active {
+        background-color: var(--active-btn-bg-color);
+        color: var(--black-color);
+        transition: 0.2s ease-out;
+    }
+
+    &:disabled {
+        background-color: var(--disabled-btn-bg-color);
+        color: var(--disabled-btn-text-color);
+        border-color: var(--disabled-btn-border-color);
+    }
+
+    &--dark {
+        background-color: var(--accent-color);
+        color: var(--popup-btn-color);
+
+        &:hover {
+            background-color: var(--hover-dark-btn-bg-color);
+            border-color: var(--hover-dark-btn-border-color);
+            color: var(--popup-btn-color);
+            transition: 0.2s ease-out;
+        }
+
+        &:active {
+            background-color: var(--active-dark-btn-bg-color);
+            border-color: var(--active-dark-btn-border-color);
+            color: var(--popup-btn-color);
+            transition: 0.2s ease-out;
+        }
+    }
+}

@@ -1,0 +1,235 @@
+.selection {
+	&__images {
+		width: 100%;
+		min-height: toRem(871);
+		position: relative;
+
+		@media only screen and (max-width: 1440px) {
+			max-width: toRem(657);
+		}
+
+		@media only screen and (max-width: 960px) {
+			max-width: toRem(300);
+			min-height: toRem(425);
+		}
+	}
+
+	&__frame {
+		position: absolute;
+		overflow: hidden;
+
+		&:first-of-type {
+			top: 0;
+			left: 0;
+			width: toRem(257);
+			height: toRem(297);
+			padding: 0;
+			background-color: var(--orange-bg);
+			border-radius: toRem(100) toRem(20) toRem(20) toRem(20);
+
+			.picture__img {
+				position: absolute;
+				top: toRem(18);
+				left: toRem(-12);
+				width: toRem(360);
+				height: toRem(450);
+			}
+
+			@media only screen and (max-width: 960px) {
+				width: toRem(100);
+				height: toRem(140);
+				border-radius: toRem(40) toRem(10) toRem(10) toRem(10);
+
+				.picture__img {
+					left: 0;
+					width: toRem(180);
+					height: toRem(225);
+				}
+			}
+		}
+
+		&:nth-of-type(2) {
+			top: toRem(149);
+			right: 0;
+			width: toRem(386);
+			height: toRem(230);
+			background-color: var(--orange-medium-bg);
+			border-radius: toRem(20) toRem(100) toRem(20) toRem(20);
+
+			
+			.picture__img {
+				position: absolute;
+				top: toRem(-27);
+				left: toRem(18);
+				width: toRem(350);
+				height: toRem(350);
+			}
+
+			@media only screen and (max-width: 960px) {
+				top: toRem(70);
+				width: toRem(190);
+				height: toRem(113);
+				border-radius: toRem(10) toRem(40) toRem(10) toRem(10);
+
+				.picture__img {
+					top: toRem(-10);
+					left: 0;
+					width: toRem(180);
+					height: toRem(180);
+				}
+			}
+		}
+
+		&:nth-of-type(3) {
+			top: toRem(317);
+			left: 0;
+			width: toRem(213);
+			height: toRem(300);
+			background-color: var(--blue-medium-bg);
+			border-radius: toRem(110);
+
+			.picture__img {
+				position: absolute;
+				top: toRem(48);
+				left: toRem(16);
+				width: toRem(192);
+				height: toRem(255);
+			}
+
+			@media only screen and (max-width: 960px) {
+				top: toRem(150);
+				width: toRem(100);
+				height: toRem(150);
+				border-radius: toRem(50);
+
+				.picture__img {
+					left: 0;
+					top: auto;
+					bottom: 0;
+					width: toRem(96);
+					height: toRem(127);
+				}
+			}
+		}
+
+		&:nth-of-type(4) {
+			bottom: toRem(254);
+			left: toRem(237);
+			width: toRem(214);
+			height: toRem(214);
+			background-color: var(--blue-light-bg);
+			border-radius: 100%;
+
+			.picture__img {
+				position: absolute;
+				top: toRem(2);
+				left: toRem(-2);
+				width: toRem(220);
+				height: toRem(235);
+			}
+
+			@media only screen and (max-width: 960px) {
+				bottom: auto;
+				left: toRem(110);
+				top: toRem(190);
+				width: toRem(108);
+				height: toRem(108);
+				border-radius: toRem(50);
+
+				.picture__img {
+					left: 50%;
+					transform: translateX(-50%);
+					top: auto;
+					bottom: toRem(-10);
+					width: toRem(110);
+					height: toRem(117);
+				}
+			}
+		}
+
+		&:nth-of-type(5) {
+			bottom: toRem(120);
+			right: 0;
+			width: toRem(182);
+			height: toRem(348);
+			background-color: var(--blue-bg);
+			border-radius: toRem(20) toRem(20) toRem(100) toRem(20);
+
+			.picture__img {
+				position: absolute;
+				top: 0;
+				left: 50%;
+				transform: translateX(-50%);
+				width: toRem(350);
+				height: toRem(350);
+			}
+
+			@media only screen and (max-width: 960px) {
+				left: toRem(220);
+				top: toRem(190);
+				width: toRem(81);
+				height: toRem(144);
+				border-radius: toRem(40);
+
+				.picture__img {	
+					top: auto;
+					bottom: 0;
+					width: toRem(120);
+					height: toRem(120);
+				}
+			}
+		}
+
+		&:last-of-type {
+			bottom: 0;
+			left: 0;
+			width: toRem(451);
+			height: toRem(230);
+			background-color: var(--orange-light-bg);
+			border-radius: toRem(20) toRem(20) toRem(20) toRem(100);
+
+			.picture__img {
+				position: absolute;
+				top: toRem(-3);
+				left: toRem(80);
+				width: toRem(330);
+				height: toRem(298);
+			}
+
+			@media only screen and (max-width: 960px) {
+				width: toRem(215);
+				height: toRem(115);
+				border-radius: toRem(10) toRem(10) toRem(10) toRem(40);
+
+				.picture__img {	
+					top: toRem(10);
+					left: 50%;
+					transform: translateX(-50%);
+					width: toRem(120);
+					height: toRem(120);
+				}
+			}
+		}
+	}
+
+	&__data {
+		width: 100%;
+		@include flex-setting(column, flex-start, flex-start);
+		gap: toRem(40);
+
+		@media only screen and (max-width: 1440px) {
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+		}
+
+		@media only screen and (max-width: 960px) {
+			grid-template-columns: 1fr;
+		}
+	}
+
+	&__item {
+		.title__highlight {
+			text-transform: uppercase;
+		}
+	}
+}

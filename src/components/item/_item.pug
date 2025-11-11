@@ -1,0 +1,27 @@
+include @/common/title/_title
+include @/common/text/_text
+include @/common/button/_button
+
+mixin selectionItem(data = {})
+	-
+		const {
+			titleText = '',
+			coloredWord = '',
+			colorClass = '',
+			tag = '',
+			titleClass = '',
+			text = '',
+			textClass = '',
+			buttonData = null,
+			extraClass = '',
+		} = data
+
+		const classes = ['item']
+		if (extraClass) classes.push(extraClass)
+		const classString = classes.join(' ')
+
+	li(class=classString)
+		+title(titleText, coloredWord, colorClass, tag, titleClass)
+		+textBlock(text, textClass)
+		if buttonData
+			+button(buttonData)

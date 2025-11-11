@@ -1,0 +1,135 @@
+- 
+	const directionData = {
+		titleText: 'Выберите направление вашей профессии',
+		coloredWord: 'профессии',
+		colorClass: 'title__highlight',
+		tag: 'h2',
+		titleClass: 'direction__title',
+		controls: [{ href: '', text: 'Образование и педагогика', mod: 'light', extraClass: 'filter__item-btn' },{ href: '', text: 'Медицина, фармацевтика, красота', mod: 'light', extraClass: 'filter__item-btn' },{ href: '', text: 'ИТ и технологии', mod: 'light', extraClass: 'filter__item-btn' },	{ href: '', text: 'Бизнес, управление, маркетинг, продажи', mod: 'light', extraClass: 'filter__item-btn' },{ href: '', text: 'Управление персоналом и кадры', mod: 'light', extraClass: 'filter__item-btn' },{ href: '', text: 'Государственная служба и управление', mod: 'light', extraClass: 'filter__item-btn' },{ href: '', text: 'Физическая культура и спорт', mod: 'light', extraClass: 'filter__item-btn' },{ href: '', text: 'Социальная сфера и услуги', mod: 'light', extraClass: 'filter__item-btn' },{ href: '', text: 'Экология', mod: 'light', extraClass: 'filter__item-btn' },{ href: '', text: 'Транспорт', mod: 'light', extraClass: 'filter__item-btn' },{ href: '', text: 'Безопасность труда и жизнедеятельности', mod: 'light', extraClass: 'filter__item-btn' },{ href: '', text: 'Промышленное производство и обеспечение', mod: 'light', extraClass: 'filter__item-btn' },{ href: '', text: 'Рабочие профессии', mod: 'light', extraClass: 'filter__item-btn' },{ href: '', text: 'Личностное развитие', mod: 'light', extraClass: 'filter__item-btn' },{ href: '', text: 'Универсальные навыки', mod: 'light', extraClass: 'filter__item-btn' },{ href: '', text: 'Все направления', mod: 'light', extraClass: 'filter__item-btn' },{ href: '', text: 'Помогите подобрать курс', mod: 'dark', extraClass: 'filter__item-btn js-modal-opener' }]
+	}
+
+- 
+	const cardsData = [
+		{ 
+			title: 'Повышение квалификации', 
+			coloredWord: '', 
+			extraClass: 'card__name', 
+			badgeType: 'heat', 
+			badgePosition: 'top', 
+			linkHref: '/#',
+			linkClass: 'card__link',
+			linkAttrs: { title: 'Подробнее о повышении квалификации', target: '_blank', rel: 'noopener' },
+			contentTypeClass: 'card--qualify variants__card', 
+			badgeClass: 'card__badge' 
+		},
+		{ 
+			title: 'Профессиональная переподготовка', 
+			coloredWord: '', 
+			extraClass: 'card__name', 
+			badgeType: '', 
+			badgePosition: '', 
+			linkHref: '/#',
+			linkClass: 'card__link',
+			linkAttrs: { title: 'Подробнее о профессиональной переподготовке', target: '_blank', rel: 'noopener' },
+			contentTypeClass: 'card--retrain variants__card', 
+			badgeClass: 'card__badge' 
+		},
+		{ 
+			title: 'Профессиональное обучение', 
+			coloredWord: '', 
+			extraClass: 'card__name', 
+			badgeType: '', 
+			badgePosition: '', 
+			linkHref: '/#',
+			linkClass: 'card__link',
+			linkAttrs: { title: 'Подробнее о профессиональном обучении', target: '_blank', rel: 'noopener' }, 
+			contentTypeClass: 'card--study variants__card', 
+			badgeClass: 'card__badge' 
+		},
+		{ 
+			title: 'Дополнительное образование', 
+			coloredWord: '', 
+			extraClass: 'card__name', 
+			badgeType: '', 
+			badgePosition: '', 
+			linkHref: '/#',
+			linkClass: 'card__link',
+			linkAttrs: { title: 'Подробнее о дополнительном образовании', target: '_blank', rel: 'noopener' }, 
+			contentTypeClass: 'card--additional variants__card', 
+			badgeClass: 'card__badge' 
+		}
+	]
+
+- 
+	const imagesData = [
+		{ 
+			src: 'assets/images/1', 
+			alt: 'Описание фото 1', 
+			className: 'selection__frame' 
+		},
+		{ 
+			src: 'assets/images/2', 
+			alt: 'Описание фото 2', 
+			className: 'selection__frame' 
+		},
+		{ 
+			src: 'assets/images/3', 
+			alt: 'Описание фото 3', 
+			className: 'selection__frame' 
+		},
+		{ 
+			src: 'assets/images/4', 
+			alt: 'Описание фото 4', 
+			className: 'selection__frame' 
+		},
+		{ 
+			src: 'assets/images/5', 
+			alt: 'Описание фото 5', 
+			className: 'selection__frame' 
+		},
+		{ 
+			src: 'assets/images/6', 
+			alt: 'Описание фото 6', 
+			className: 'selection__frame' 
+		},
+	]
+
+- 
+	const items = [
+		{
+			titleText: 'Ещё не нашли?',
+			coloredWord: '',
+			colorClass: '',
+			tag: 'h3',
+			titleClass: 'selection__name',
+			text: 'Ответьте на 4 простых вопроса и мы поможем выбрать необходимый вам курс',
+			textClass: 'selection__description',
+			buttonData: {
+				tag: 'a',
+				href: '/test',
+				text: 'Пройти тест',
+				mod: 'primary',
+				extraClass: 'selection__btn',
+				attrs: { target: '_blank', title: 'Пройти тест' }
+			},
+			extraClass: 'selection__item'
+		},
+		{
+			titleText: 'Или начните бесплатно прямо сейчас!',
+			coloredWord: 'бесплатно',
+			colorClass: 'title__highlight',
+			tag: 'h3',
+			titleClass: 'selection__name',
+			text: 'Узнайте обо всех наших бесплатных курсах, которые подходят именно для вас!',
+			textClass: 'selection__description',
+			buttonData: {
+				tag: 'a',
+				href: '/try-for-free',
+				text: 'Попробовать бесплатно',
+				mod: 'primary',
+				extraClass: 'selection__btn',
+				attrs: { target: '_blank', title: 'Попробовать бесплатно' }
+			},
+			extraClass: 'selection__item'
+		}
+	]

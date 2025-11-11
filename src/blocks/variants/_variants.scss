@@ -1,0 +1,17 @@
+.variants {
+	&__list {
+		width: 100%;
+		display: grid;
+		grid-template-columns: repeat(4, 1fr);
+		gap: toRem(20);
+
+		@media only screen and (max-width: 1440px) {
+			grid-template-columns: repeat(2, 1fr);
+			gap: toRem(16) toRem(16);
+		}
+
+		@media only screen and (max-width: 720px) {
+			grid-template-columns: 1fr;
+		}
+	}
+}

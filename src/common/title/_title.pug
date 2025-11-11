@@ -1,0 +1,24 @@
+mixin title(text, coloredWord, colorClass='highlight', tag='h1', extraClass='')
+  -
+    const Tag = tag;
+    const baseClass = 'title';
+    let modClass = '';
+    if (tag === 'h1') modClass = `${baseClass}--primary`;
+    else if (tag === 'h2') modClass = `${baseClass}--secondary`;
+    else if (tag === 'h3') modClass = `${baseClass}--subtitle`;
+    else if (tag === 'b') modClass = `${baseClass}--name`;
+    const classes = [baseClass, modClass, extraClass].filter(Boolean).join(' ');
+    let parts = [];
+    if (coloredWord && text.includes(coloredWord)) {
+      parts = text.split(new RegExp(`(${coloredWord})`));
+    }
+
+  #{Tag}(class=classes)
+    if (parts.length)
+      each part in parts
+        if (part === coloredWord)
+          span(class=colorClass)= part
+        else
+          | #{part}
+    else
+      | #{text}

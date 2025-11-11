@@ -1,0 +1,13 @@
+include @/components/item/_item
+include @/common/title/_title
+include @/common/text/_text
+include @/common/picture/_picture
+
+mixin selectionBlock(imagesData, items)
+  section.selection.section
+    .selection__images
+      each image in imagesData
+        +pictureBlock(image.src, image.alt, image.className)
+    ul.selection__data
+      each item in items
+        +selectionItem(item)

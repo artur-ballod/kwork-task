@@ -1,0 +1,4 @@
+mixin textBlock(text, extraClass = '')
+  -
+    const classes = ['description', extraClass].filter(Boolean).join(' ');
+  p(class=classes)= text

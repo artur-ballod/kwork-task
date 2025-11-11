@@ -1,0 +1,14 @@
+mixin badge(type, position = 'top', badgeClass)
+  -
+    const baseClass = 'badge';
+    const typeClass = `${baseClass}--${type}`;
+    const posClass = position === 'top' ? `${baseClass}--top` : `${baseClass}--bottom`;
+    const classes = [badgeClass, baseClass, typeClass, posClass].join(' ');
+    const textMap = {
+      heat: 'Хит продаж',
+      new: 'Новинка',
+      discount: 'Скидка 15%',
+      popular: 'Популярно'
+    };
+    const text = textMap[type] || '';
+  span(class=classes)= text

@@ -1,0 +1,36 @@
+:root {
+    --bg-color: #fff;
+	--black-color: #161928;
+	--white-color: #ffffff;
+	--popup-btn-color: #fcfcfd;
+	--accent-color: #453fe1;
+	--hover-btn-text-color: #251aff;
+	--hover-btn-bg-color: #e3e2fb;
+	--active-btn-bg-color: #c5c3f6;
+	--disabled-btn-bg-color: #e3e2fb;
+	--disabled-btn-border-color: #a9acc0;
+	--disabled-btn-text-color: #a9acc0;
+	--hover-dark-btn-bg-color: #251aff;
+	--hover-dark-btn-border-color: #251aff;
+	--active-dark-btn-bg-color: #3732b4;
+	--active-dark-btn-border-color: #3732b4;
+	--hover-card-color: #251aff;
+	--card-shadow: 0 2px 8px -2px rgba(0, 0, 0, 0.05), 0 4px 15px 0 rgba(0, 0, 0, 0.05);
+	// fonts
+	--primary-font: 'Raleway', Arial, sans-serif;
+	--secondary-font: 'Inter', Arial, sans-serif;
+	// badges
+	--heat-bg: #e8912e;
+	--new-bg: #0070dc;
+	--sale-bg: #52ba63;
+	--popular-bg: #fec923;
+	// other bg`s
+	--orange-bg: #FFCB28;
+	--orange-medium-bg: #FFEFBC;
+	--orange-light-bg: #FFFAEA;
+	--blue-bg: #453FE1;
+	--blue-medium-bg: #8B91BE;
+	--blue-light-bg: #F9F9FB;
+	// breakpoints vars
+	--content-width-lg: 1400px; 
+}
